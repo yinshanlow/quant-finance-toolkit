@@ -3,7 +3,7 @@
 Markowitz mean-variance optimization, three independent ways to estimate
 Value-at-Risk, a formal statistical backtest of each one, Expected Shortfall,
 and a historical stress-test scenario — all run on **real market data** for
-five liquid US large-caps (AAPL, MSFT, GOOGL, AMZN) plus SPY as a market proxy.
+four liquid US large-caps (AAPL, MSFT, GOOGL, AMZN) plus SPY as a market proxy.
 
 ## Data
 

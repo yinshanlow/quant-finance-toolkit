@@ -3,7 +3,8 @@
 Five pricing methods for the same underlying problem (a European or American
 option on a single equity), each earning its place by doing something the
 previous one can't: a closed-form formula, a discrete-time tree, simulation,
-a PDE grid, and path-dependent payoffs simulation can price but a formula can't.
+a PDE grid, and path-dependent exotics, which simulation can price but a
+formula can't.
 
 ## Contents
 

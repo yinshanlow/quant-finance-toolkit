@@ -17,9 +17,11 @@ A's worked examples, specifically so the comparison is direct:
 - **Heston** (ρ=-0.7, the standard equity "leverage effect" assumption —
   volatility rises when the asset falls) produces a monotonic downward skew:
   25.4% implied vol at K=70 down to 15.1% at K=130.
-- **Merton jump-diffusion** produces a smile of a different shape — both
-  wings priced above the center, because a small constant probability of a
-  sudden jump matters more to far-OTM strikes than to the money.
+- **Merton jump-diffusion** (jump mean -8% here) produces a skew of a
+  different shape: above Black-Scholes at every strike, from 29.5% at K=70
+  to 25.9% at K=130, steep on the downside and nearly flat on the upside.
+  Jumps fatten the tails, which far-OTM strikes feel more than at-the-money
+  ones.
 
 Both are real curvature the same closed-form BS pricer from Part A cannot
 produce at any single sigma — the whole point of this comparison.

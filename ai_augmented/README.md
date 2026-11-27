@@ -1,21 +1,15 @@
-# Part E — AI-Augmented Quant Research (the differentiator)
+# Part E — AI-Augmented Quant Research
 
-Classical derivatives math is table stakes in quant research — this module
-exists because the more differentiated, complementary skillset is combining
-**AI/ML engineering with quant rigor**. Systematic trading firms are
-increasingly building in-house AI capability for signal generation, model
-interpretability, and risk tooling, and that combination is rarer than
-strong classical math alone. Parts A-D of this toolkit prove classical quant
-fundamentals; this part proves the AI-engineering half of that combination,
-on the same real market data pipeline built for Part D.
+ML signal generation, model interpretability and an LLM research assistant,
+all built on the same real market data pipeline as Part D. Parts A-D cover
+classical quant fundamentals; this part adds **AI/ML engineering with the
+same quant rigor**.
 
-Three pieces, each targeting a specific capability:
-
-| Sub-module | Targets |
+| Sub-module | What it does |
 |---|---|
-| `signal_model.py` | "ML-based signal generation" |
-| `interpretability.py` + `risk_model.py` | "model interpretability" |
-| `research_assistant/` | applied LLM/RAG engineering, reused from the GenAI portfolio project |
+| `signal_model.py` | ML-based signal generation, benchmarked against a simple baseline |
+| `interpretability.py` + `risk_model.py` | SHAP interpretability on two models |
+| `research_assistant/` | LLM/RAG research assistant, the same pattern as the GenAI portfolio project |
 
 ---
 
@@ -75,7 +69,10 @@ than a 4-ticker demo.
 
 Applied to **two** models, deliberately not just the flashy one:
 
-**The return-signal XGBoost model** (`ai_augmented/figures/shap_signal_importance.png`):
+**The return-signal XGBoost model:**
+
+![Signal model SHAP importance](figures/shap_signal_importance.png)
+
 63-day momentum and 21-day volatility carry the most weight. Worth stating
 plainly: SHAP explains what a model is *using*, not whether what it's using
 is predictive — this model's feature ranking is coherent, but the model

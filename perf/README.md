@@ -1,9 +1,8 @@
 # Part F — C++ Performance Component
 
-The concrete, measured answer to "do you actually have C++ experience,"
-rather than a bullet point on a CV: Part A's naive Monte Carlo pricer's inner
-loop, rewritten in C++ and exposed to Python via `pybind11`, benchmarked
-against the pure Python/NumPy version at increasing path counts.
+Part A's naive Monte Carlo pricer's inner loop, rewritten in C++ and exposed
+to Python via `pybind11`, then benchmarked against the Python/NumPy version
+at increasing path counts. The point is a measured result, not a claim.
 
 ## Build
 
