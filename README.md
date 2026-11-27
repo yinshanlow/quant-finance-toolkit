@@ -5,7 +5,7 @@ built to demonstrate both classical quantitative finance fundamentals and
 the AI/ML engineering skillset that increasingly complements them in modern
 quant research and trading teams.
 
-Sibling repo to [`quant-research-lab`](../quant-research-lab) (a
+Sibling repo to [`quant-research-lab`](https://github.com/yinshanlow/quant-research-lab) (a
 falsification-first systematic strategy research repo — pre-registration,
 walk-forward validation, block bootstrap, BH-FDR, permutation tests). That
 repo goes deep on one pre-registered hypothesis (does an ML signal beat this

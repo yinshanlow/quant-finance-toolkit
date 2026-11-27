@@ -8,3 +8,8 @@ build/
 .ipynb_checkpoints/
 data/cache/
 .DS_Store
+
+# Env files
+.env
+.env.*
+!.env.example

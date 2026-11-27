@@ -42,7 +42,7 @@ st.title("📈 Quant Finance Toolkit")
 st.caption(
     "Derivatives pricing, portfolio risk, and AI-augmented quant research — interactive demo. "
     "Every chart here calls the same tested functions as `tests/`, not a separate UI-only implementation. "
-    "[Full source & READMEs on GitHub](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit)."
+    "[Full source & READMEs on GitHub](https://github.com/yinshanlow/quant-finance-toolkit/tree/main)."
 )
 
 tabs = st.tabs([
@@ -79,12 +79,12 @@ not just in the READMEs, but with a real number or plot proving it. A few highli
 - **Part F**: a naive single-threaded C++ rewrite is honestly reported **slower** than vectorized
   NumPy; the multi-threaded version is what delivers a genuine speedup.
 
-Full write-ups: [pricing](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit/pricing) ·
-[risk](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit/risk) ·
-[ai_augmented](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit/ai_augmented) ·
-[advanced_models](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit/advanced_models) ·
-[perf](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit/perf) ·
-[fixed_income](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit/fixed_income)
+Full write-ups: [pricing](https://github.com/yinshanlow/quant-finance-toolkit/tree/main/pricing) ·
+[risk](https://github.com/yinshanlow/quant-finance-toolkit/tree/main/risk) ·
+[ai_augmented](https://github.com/yinshanlow/quant-finance-toolkit/tree/main/ai_augmented) ·
+[advanced_models](https://github.com/yinshanlow/quant-finance-toolkit/tree/main/advanced_models) ·
+[perf](https://github.com/yinshanlow/quant-finance-toolkit/tree/main/perf) ·
+[fixed_income](https://github.com/yinshanlow/quant-finance-toolkit/tree/main/fixed_income)
         """
     )
 
@@ -335,7 +335,7 @@ with tabs[5]:
 The Part A Monte Carlo pricer's inner loop, rewritten in C++ (pybind11), benchmarked against
 Python/NumPy. **Building C++ live in this hosted environment isn't attempted here** — the numbers
 below are the actual measured results from building and running it locally (see
-[`perf/README.md`](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit/perf)
+[`perf/README.md`](https://github.com/yinshanlow/quant-finance-toolkit/tree/main/perf)
 for the full write-up and how to reproduce it).
         """
     )

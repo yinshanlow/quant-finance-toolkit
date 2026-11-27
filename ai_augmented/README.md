@@ -64,7 +64,7 @@ hide. Two honest caveats on *why*, both real limitations rather than excuses:
    this whole toolkit is built around, not against building the ML pipeline.
 
 **This finding is retested properly in the sibling
-[`quant-research-lab`](../../quant-research-lab) repo** — a real 30-stock
+[`quant-research-lab`](https://github.com/yinshanlow/quant-research-lab) repo** — a real 30-stock
 cross-sectional universe, an 18.5-year sample, pre-registered gates, block
 bootstrap confidence intervals, BH-FDR-corrected hyperparameter selection,
 and a locked out-of-sample window opened exactly once. The answer comes out
